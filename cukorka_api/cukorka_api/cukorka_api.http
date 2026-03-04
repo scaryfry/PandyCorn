@@ -1,0 +1,35 @@
+@cukorka_api_HostAddress = http://localhost:5041
+
+GET {{cukorka_api_HostAddress}}/getall/
+Accept: application/json
+###
+GET {{cukorka_api_HostAddress}}/get/2
+Accept: application/json
+###
+POST {{cukorka_api_HostAddress}}/post/
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Mate cukorkaja 1000000000",
+  "price": 200,
+  "stock": 300
+}
+###
+PUT {{cukorka_api_HostAddress}}/update/21
+Content-Type: application/json
+Accept: application/json
+{
+  "name": "Mate cukorkaja 6458237645625",
+  "price": 400,
+  "stock": 100
+}
+###
+DELETE {{cukorka_api_HostAddress}}/delete/24
+Content-Type: application/json
+Accept: application/json
+###
+GET {{cukorka_api_HostAddress}}/mostExpensive
+###
+GET {{cukorka_api_HostAddress}}/smallestStock
+
